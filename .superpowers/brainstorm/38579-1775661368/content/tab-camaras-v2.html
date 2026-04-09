@@ -1,0 +1,55 @@
+<h2>📷 Tab 9 — Cámaras (actualizado)</h2>
+<p class="subtitle">Dos secciones en la misma vista: Sosafe Home (análisis actual) + Smartlab (historia y predicción).</p>
+
+<div class="options">
+
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>Dos secciones separadas con divisor visual</h3>
+      <p>
+        <b>Sección 1 — Sosafe Home:</b> Banner de impacto + tarjetas con/sin cámara + gráfico comparativo (igual que opción A anterior).<br><br>
+        <b>Sección 2 — Historia Smartlab:</b> KPIs de retención de usuarios que tenían Smartlab (churn, días activo, CLTV). Un bloque de texto que conecta la historia: "Los usuarios con Smartlab tenían X% menos churn que sin cámara. Con Tuya esperamos comportamiento similar o mejor". Una línea de retención comparando Smartlab vs sin cámara vs Sosafe Home.
+      </p>
+      <div class="mockup" style="margin-top:12px">
+        <div class="mockup-header">Estructura de la vista</div>
+        <div class="mockup-body" style="font-family:Inter,sans-serif;font-size:11px;padding:14px">
+          <div style="border-left:3px solid #10b97e;padding-left:10px;margin-bottom:12px">
+            <div style="font-weight:700;color:#1a1d2e;margin-bottom:4px">📷 SOSAFE HOME — Análisis actual</div>
+            <div style="color:#5c6280">Banner impacto · Tarjetas con/sin cámara · Gráfico comparativo</div>
+          </div>
+          <div style="border:1px dashed #e2e5ef;margin:12px 0;position:relative;text-align:center">
+            <span style="background:#fff;padding:0 8px;font-size:10px;color:#9099b5;position:relative;top:-7px">ANÁLISIS HISTÓRICO</span>
+          </div>
+          <div style="border-left:3px solid #9099b5;padding-left:10px">
+            <div style="font-weight:700;color:#1a1d2e;margin-bottom:4px">📼 SMARTLAB — Historia y predicción</div>
+            <div style="color:#5c6280">KPIs Smartlab · Curva de retención Smartlab vs sin cámara · Bloque "qué predice esto para Tuya"</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Una sola vista unificada de 3 grupos</h3>
+      <p>En vez de dos secciones separadas, un solo análisis comparativo que pone los 3 grupos en paralelo: <b>Sosafe Home</b> vs <b>Smartlab (histórico)</b> vs <b>Sin cámara</b>. Un gráfico de barras con los 3 grupos, una tabla resumen con los 3, y al final un bloque de predicción para Tuya. Más compacto pero pierde algo de narrativa.</p>
+      <div style="background:#f4f6fa;border-radius:8px;padding:10px;margin-top:10px;font-size:12px;color:#5c6280">
+        Permite comparar directamente los 3 grupos pero puede ser difícil de leer si hay pocos usuarios Smartlab.
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>Opción A + upsell de activos sin cámara</h3>
+      <p>Todo lo de la opción A (dos secciones) más una tercera sección al fondo: "Oportunidad de upsell — activos sin cámara". Lista y CSV descargable de usuarios activos sin ninguna cámara (ni Sosafe Home ni Smartlab), mostrando el MRR adicional que generarías si los conviertes. La historia de Smartlab refuerza el argumento de venta.</p>
+      <div style="background:#fff7ed;border:1px solid #fed7aa;border-radius:8px;padding:10px;margin-top:10px;font-size:12px;color:#92400e">
+        💡 Recomendado — conecta el análisis histórico con una acción comercial concreta de hoy.
+      </div>
+    </div>
+  </div>
+
+</div>

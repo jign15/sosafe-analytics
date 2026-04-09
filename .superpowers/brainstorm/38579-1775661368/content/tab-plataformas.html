@@ -1,0 +1,72 @@
+<h2>📱 Tab 8 — Plataformas (iOS vs Android)</h2>
+<p class="subtitle">Actualmente: gráfico de barras agrupadas + métricas por columna. ¿Cómo mejoramos la comparación?</p>
+
+<div class="options">
+
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>Tarjetas de plataforma lado a lado + gráfico mejorado</h3>
+      <p>Reemplazar las métricas por columna con dos tarjetas grandes, una por plataforma, que muestren todos los datos de forma clara: usuarios totales, activos, churn, MRR, días activo y CLTV. El gráfico de barras agrupadas se mantiene pero se simplifica para mostrar solo las métricas más relevantes (churn y MRR).</p>
+      <div class="mockup" style="margin-top:12px">
+        <div class="mockup-header">Vista previa — Opción A</div>
+        <div class="mockup-body" style="font-family:Inter,sans-serif;font-size:12px;padding:16px">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px">
+            <div style="background:#fff;border:1px solid #e2e5ef;border-radius:10px;overflow:hidden">
+              <div style="background:#4f8ef7;padding:10px 14px;color:white;font-weight:700;display:flex;align-items:center;gap:8px">
+                <span style="font-size:18px"></span> iOS
+              </div>
+              <div style="padding:12px;display:grid;grid-template-columns:1fr 1fr;gap:8px">
+                <div><div style="font-size:10px;color:#9099b5">ACTIVOS</div><div style="font-weight:700">2.941</div></div>
+                <div><div style="font-size:10px;color:#9099b5">MRR</div><div style="font-weight:700;color:#e8431a">$33.4M</div></div>
+                <div><div style="font-size:10px;color:#9099b5">CHURN</div><div style="font-weight:700;color:#ef4444">64.2%</div></div>
+                <div><div style="font-size:10px;color:#9099b5">CLTV</div><div style="font-weight:700">$112k</div></div>
+                <div><div style="font-size:10px;color:#9099b5">DÍAS ACTIVO</div><div style="font-weight:700">88d</div></div>
+                <div><div style="font-size:10px;color:#9099b5">TOTAL BASE</div><div style="font-weight:700">11.240</div></div>
+              </div>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e5ef;border-radius:10px;overflow:hidden">
+              <div style="background:#10b97e;padding:10px 14px;color:white;font-weight:700;display:flex;align-items:center;gap:8px">
+                <span style="font-size:18px">🤖</span> Android
+              </div>
+              <div style="padding:12px;display:grid;grid-template-columns:1fr 1fr;gap:8px">
+                <div><div style="font-size:10px;color:#9099b5">ACTIVOS</div><div style="font-weight:700">1.882</div></div>
+                <div><div style="font-size:10px;color:#9099b5">MRR</div><div style="font-weight:700;color:#e8431a">$9.4M</div></div>
+                <div><div style="font-size:10px;color:#9099b5">CHURN</div><div style="font-weight:700;color:#f59e0b">70.1%</div></div>
+                <div><div style="font-size:10px;color:#9099b5">CLTV</div><div style="font-weight:700">$74k</div></div>
+                <div><div style="font-size:10px;color:#9099b5">DÍAS ACTIVO</div><div style="font-weight:700">62d</div></div>
+                <div><div style="font-size:10px;color:#9099b5">TOTAL BASE</div><div style="font-weight:700">7.192</div></div>
+              </div>
+            </div>
+          </div>
+          <div style="background:#f4f6fa;border-radius:8px;padding:10px;min-height:50px;display:flex;align-items:center;justify-content:center;color:#9099b5;font-size:11px">
+            📊 Gráfico comparativo (churn y MRR simplificado)
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Solo mejorar estilo del layout actual</h3>
+      <p>Mantener la estructura de métricas por columna con <code>st.metric</code> pero aplicar las nuevas KPI cards estilizadas. El gráfico de barras agrupadas se mantiene igual. Cambio mínimo.</p>
+      <div style="background:#f4f6fa;border-radius:8px;padding:10px;margin-top:10px;font-size:12px;color:#5c6280">
+        Rápido de implementar, sin cambio estructural.
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>Opción A + indicador de "plataforma más valiosa"</h3>
+      <p>Todo lo de la opción A más un banner automático que destaca qué plataforma conviene más priorizar: "iOS genera 78% del MRR con menor churn — prioriza la experiencia iOS en próximas iteraciones de producto."</p>
+      <div style="background:#fff7ed;border:1px solid #fed7aa;border-radius:8px;padding:10px;margin-top:10px;font-size:12px;color:#92400e">
+        💡 Convierte el análisis en una recomendación accionable directamente en la vista.
+      </div>
+    </div>
+  </div>
+
+</div>

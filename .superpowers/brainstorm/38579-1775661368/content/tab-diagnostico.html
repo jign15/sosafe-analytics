@@ -1,0 +1,78 @@
+<h2>🔍 Tab 1 — Diagnóstico</h2>
+<p class="subtitle">¿Cómo debería verse la vista de diagnóstico? Elige el enfoque que más te convence.</p>
+
+<div class="options">
+
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>Data Health Score — Visual primero</h3>
+      <p>Un número grande de "calidad de datos" (0–100) domina el top de la vista. Debajo, 4 KPI cards con conteos clave. Las inconsistencias se muestran como tarjetas de alerta con colores (rojo/verde), no como texto plano. Los conteos por plan y plataforma se muestran como barras horizontales mini, no listas de bullets.</p>
+      <div class="mockup" style="margin-top:12px">
+        <div class="mockup-header">Vista previa — Opción A</div>
+        <div class="mockup-body" style="font-family:Inter,sans-serif;font-size:13px;padding:16px">
+          <!-- Health Score -->
+          <div style="text-align:center;margin-bottom:20px;padding:16px;background:#f4f6fa;border-radius:10px">
+            <div style="font-size:11px;text-transform:uppercase;letter-spacing:0.08em;color:#9099b5;margin-bottom:4px">DATA QUALITY SCORE</div>
+            <div style="font-size:48px;font-weight:800;color:#10b97e;line-height:1">87</div>
+            <div style="font-size:12px;color:#5c6280">/100 — Buena calidad</div>
+          </div>
+          <!-- 4 KPIs -->
+          <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px">
+            <div style="background:#fff;border:1px solid #e2e5ef;border-radius:8px;padding:10px;text-align:center">
+              <div style="font-size:10px;text-transform:uppercase;color:#9099b5">CSV Total</div>
+              <div style="font-size:20px;font-weight:700;color:#1a1d2e">18.432</div>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e5ef;border-radius:8px;padding:10px;text-align:center">
+              <div style="font-size:10px;text-transform:uppercase;color:#9099b5">Chile (+56)</div>
+              <div style="font-size:20px;font-weight:700;color:#1a1d2e">17.891</div>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e5ef;border-radius:8px;padding:10px;text-align:center">
+              <div style="font-size:10px;text-transform:uppercase;color:#9099b5">Excluidos</div>
+              <div style="font-size:20px;font-weight:700;color:#e8431a">541</div>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e5ef;border-radius:8px;padding:10px;text-align:center">
+              <div style="font-size:10px;text-transform:uppercase;color:#9099b5">Activos Hoy</div>
+              <div style="font-size:20px;font-weight:700;color:#10b97e">4.823</div>
+            </div>
+          </div>
+          <!-- Inconsistencias -->
+          <div style="font-size:11px;text-transform:uppercase;letter-spacing:0.08em;color:#9099b5;margin-bottom:8px">INCONSISTENCIAS</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+            <div style="background:#fef2f2;border:1px solid #fecaca;border-radius:8px;padding:10px;display:flex;align-items:center;gap:8px">
+              <span style="font-size:18px">⚠️</span>
+              <div><div style="font-weight:600;color:#ef4444">23 registros</div><div style="font-size:11px;color:#5c6280">Store Active / SOSAFE Inactive</div></div>
+            </div>
+            <div style="background:#f0fdf4;border:1px solid #bbf7d0;border-radius:8px;padding:10px;display:flex;align-items:center;gap:8px">
+              <span style="font-size:18px">✅</span>
+              <div><div style="font-weight:600;color:#10b97e">0 registros</div><div style="font-size:11px;color:#5c6280">Expirados pero SOSAFE Active</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Tabla detallada — Foco en los datos</h3>
+      <p>Sin score visual. Los 4 KPIs arriba como ahora pero usando las nuevas KPI cards con estilo. Los conteos por Status, Store, Plan y Plataforma se muestran en una tabla expandible con números y porcentajes. Las inconsistencias quedan como mensajes de warning/success de Streamlit, más compactos.</p>
+      <div style="background:#f4f6fa;border-radius:8px;padding:10px;margin-top:10px;font-size:12px;color:#5c6280;text-align:center">
+        Más denso en información, menos visual. Ideal si usas esto como herramienta técnica.
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>Combinar A + tabla de inconsistencias descargable</h3>
+      <p>El diseño visual de la Opción A (health score + KPIs + tarjetas de alerta) más una tabla interactiva al final que lista exactamente qué registros son inconsistentes, con botón para descargar ese CSV. Así puedes actuar sobre los problemas directamente desde el dashboard.</p>
+      <div style="background:#fff7ed;border:1px solid #fed7aa;border-radius:8px;padding:10px;margin-top:10px;font-size:12px;color:#92400e">
+        💡 Recomendado si quieres no solo ver los problemas sino exportarlos para corregirlos en Retool.
+      </div>
+    </div>
+  </div>
+
+</div>

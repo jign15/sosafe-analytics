@@ -1,0 +1,72 @@
+<h2>📉 Tab 5 — Churn</h2>
+<p class="subtitle">Actualmente: 3 métricas + gráfico de barras por plataforma. ¿Cómo lo profundizamos?</p>
+
+<div class="options">
+
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>Churn desglosado por era + razones visibles</h3>
+      <p>Fila de 4 KPI cards: Churn global, Churn pre-Nov 2025, Churn post-Nov 2025 (paywall), y MRR perdido total. Debajo, tres gráficos de barras lado a lado: churn por plataforma (ya existe), churn por plan, y churn por era. Al final, un bloque de texto que explica en lenguaje simple la diferencia entre las 3 poblaciones de churn.</p>
+      <div class="mockup" style="margin-top:12px">
+        <div class="mockup-header">Vista previa — Opción A</div>
+        <div class="mockup-body" style="font-family:Inter,sans-serif;font-size:12px;padding:16px">
+          <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px">
+            <div style="background:#fff;border:1px solid #e2e5ef;border-top:2px solid #ef4444;border-radius:8px;padding:10px">
+              <div style="font-size:10px;color:#9099b5">CHURN GLOBAL</div>
+              <div style="font-size:17px;font-weight:700;color:#ef4444">66.5%</div>
+              <div style="font-size:10px;color:#9099b5">base histórica</div>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e5ef;border-top:2px solid #9099b5;border-radius:8px;padding:10px">
+              <div style="font-size:10px;color:#9099b5">CHURN PRE-NOV 2025</div>
+              <div style="font-size:17px;font-weight:700;color:#1a1d2e">74.2%</div>
+              <div style="font-size:10px;color:#9099b5">sin valor real</div>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e5ef;border-top:2px solid #f59e0b;border-radius:8px;padding:10px">
+              <div style="font-size:10px;color:#9099b5">CHURN POST-NOV 2025</div>
+              <div style="font-size:17px;font-weight:700;color:#f59e0b">38.1%</div>
+              <div style="font-size:10px;color:#9099b5">paywall activo</div>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e5ef;border-top:2px solid #ef4444;border-radius:8px;padding:10px">
+              <div style="font-size:10px;color:#9099b5">MRR PERDIDO</div>
+              <div style="font-size:17px;font-weight:700;color:#ef4444">$124M</div>
+              <div style="font-size:10px;color:#9099b5">histórico acumulado</div>
+            </div>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px">
+            <div style="background:#f4f6fa;border-radius:8px;padding:10px;min-height:60px;display:flex;align-items:center;justify-content:center;color:#9099b5;font-size:11px">📊 Por plataforma</div>
+            <div style="background:#f4f6fa;border-radius:8px;padding:10px;min-height:60px;display:flex;align-items:center;justify-content:center;color:#9099b5;font-size:11px">📊 Por plan</div>
+            <div style="background:#f4f6fa;border-radius:8px;padding:10px;min-height:60px;display:flex;align-items:center;justify-content:center;color:#9099b5;font-size:11px">📊 Por era</div>
+          </div>
+          <div style="background:#fef2f2;border:1px solid #fecaca;border-radius:8px;padding:10px;font-size:11px;color:#1a1d2e;line-height:1.6">
+            <b style="color:#ef4444">¿Por qué el churn se ve tan alto?</b><br>
+            El 74% de los usuarios históricos se fueron <i>antes</i> de noviembre 2025, cuando Sosafe no tenía paywall ni el producto completo. Ese churn no es recuperable. El churn real post-producto es <b>38%</b>, mucho más manejable.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Churn como embudo visual</h3>
+      <p>Mostrar el churn como un funnel descendente: Total base → Activos → Churneados → Recuperables. Cada paso muestra el porcentaje que pasa al siguiente nivel. Más visual e intuitivo para presentar a stakeholders no técnicos.</p>
+      <div style="background:#f4f6fa;border-radius:8px;padding:10px;margin-top:10px;font-size:12px;color:#5c6280">
+        Pierde detalle de los sub-grupos (pre/post Nov 2025) pero es más fácil de entender de un vistazo.
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>Opción A + tabla de churneados recientes descargable</h3>
+      <p>Todo lo de la opción A más una tabla de los últimos 90 días de churn: quién se fue, qué plan tenía, cuánto MRR representaba, y si tenía cámara. Con botón de descarga CSV para accionar campañas de win-back.</p>
+      <div style="background:#fff7ed;border:1px solid #fed7aa;border-radius:8px;padding:10px;margin-top:10px;font-size:12px;color:#92400e">
+        💡 Muy útil si planeas campañas de reactivación — tienes la lista lista para cargar en tu herramienta de email.
+      </div>
+    </div>
+  </div>
+
+</div>

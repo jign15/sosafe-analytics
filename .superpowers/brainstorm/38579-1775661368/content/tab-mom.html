@@ -1,0 +1,93 @@
+<h2>📈 Tab 4 — MoM Growth</h2>
+<p class="subtitle">Actualmente: gráfico de barras MRR nuevo/churneado + tabla detalle. ¿Cómo lo mejoramos?</p>
+
+<div class="options">
+
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>Mantener gráfico + agregar KPIs de resumen arriba</h3>
+      <p>Antes del gráfico actual, una fila de 3 KPIs de contexto: MRR del último mes, NMRR neto del último mes (+ o −), y el mes con mejor crecimiento histórico. El gráfico queda igual pero con mejor interactividad (tooltip mejorado). La tabla ya está bien — solo mejorar formato visual.</p>
+      <div class="mockup" style="margin-top:12px">
+        <div class="mockup-header">Vista previa — Opción A</div>
+        <div class="mockup-body" style="font-family:Inter,sans-serif;font-size:12px;padding:16px">
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px">
+            <div style="background:#fff;border:1px solid #e2e5ef;border-top:2px solid #e8431a;border-radius:8px;padding:10px">
+              <div style="font-size:10px;color:#9099b5">MRR ÚLTIMO MES</div>
+              <div style="font-size:17px;font-weight:700;color:#1a1d2e">$42.830.000</div>
+              <div style="font-size:10px;color:#9099b5">Marzo 2026</div>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e5ef;border-top:2px solid #10b97e;border-radius:8px;padding:10px">
+              <div style="font-size:10px;color:#9099b5">NMRR NETO (último mes)</div>
+              <div style="font-size:17px;font-weight:700;color:#10b97e">+$2.140.000</div>
+              <div style="font-size:10px;color:#10b97e">▲ Crecimiento positivo</div>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e5ef;border-top:2px solid #4f8ef7;border-radius:8px;padding:10px">
+              <div style="font-size:10px;color:#9099b5">MEJOR MES HISTÓRICO</div>
+              <div style="font-size:17px;font-weight:700;color:#1a1d2e">Nov 2025</div>
+              <div style="font-size:10px;color:#4f8ef7">+$8.900.000 NMRR</div>
+            </div>
+          </div>
+          <div style="background:#f4f6fa;border-radius:8px;padding:10px;min-height:60px;display:flex;align-items:center;justify-content:center;color:#9099b5">
+            📊 Gráfico MoM actual (barras apiladas + línea acumulado)
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Gráfico de "puente" (waterfall) mes a mes</h3>
+      <p>Reemplazar el gráfico actual por un gráfico tipo waterfall (cascada) que muestra visualmente cómo cada mes el MRR sube o baja: barra base (MRR anterior) → + nuevos − churneados = MRR nuevo. Muy usado en reportes de SaaS para mostrar movimiento de revenue. La tabla detalle se mantiene igual.</p>
+      <div class="mockup" style="margin-top:10px">
+        <div class="mockup-header">Waterfall sketch</div>
+        <div class="mockup-body" style="font-family:Inter,sans-serif;font-size:11px;padding:12px">
+          <div style="display:flex;align-items:flex-end;gap:4px;height:60px;padding:0 8px">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px">
+              <div style="width:28px;background:#4f8ef7;height:40px;border-radius:3px 3px 0 0"></div>
+              <span style="color:#9099b5">Ene</span>
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px">
+              <div style="width:28px;background:#10b97e;height:10px;border-radius:3px 3px 0 0;margin-bottom:0"></div>
+              <div style="width:28px;height:40px"></div>
+              <span style="color:#9099b5"></span>
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px">
+              <div style="width:28px;background:#ef4444;height:6px;border-radius:3px 3px 0 0"></div>
+              <div style="width:28px;height:44px"></div>
+              <span style="color:#9099b5"></span>
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px">
+              <div style="width:28px;background:#4f8ef7;height:44px;border-radius:3px 3px 0 0"></div>
+              <span style="color:#9099b5">Feb</span>
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px">
+              <div style="width:28px;background:#10b97e;height:14px;border-radius:3px 3px 0 0;margin-bottom:0"></div>
+              <div style="width:28px;height:30px"></div>
+              <span style="color:#9099b5"></span>
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px">
+              <div style="width:28px;background:#4f8ef7;height:52px;border-radius:3px 3px 0 0"></div>
+              <span style="color:#9099b5">Mar</span>
+            </div>
+          </div>
+          <div style="font-size:10px;color:#9099b5;text-align:center;margin-top:4px">Azul = MRR base · Verde = nuevos · Rojo = churn</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>Opción A + análisis de aceleración</h3>
+      <p>Todo lo de la opción A más un indicador de "aceleración": ¿el NMRR está acelerando o desacelerando? Se muestra como una flecha con texto contextual ("Tu crecimiento se desaceleró 3 meses consecutivos — revisa churn en plan Basic"). Útil para detectar tendencias antes de que sean problemas.</p>
+      <div style="background:#fff7ed;border:1px solid #fed7aa;border-radius:8px;padding:10px;margin-top:10px;font-size:12px;color:#92400e">
+        💡 Recomendado — agrega contexto estratégico sin complicar la vista.
+      </div>
+    </div>
+  </div>
+
+</div>

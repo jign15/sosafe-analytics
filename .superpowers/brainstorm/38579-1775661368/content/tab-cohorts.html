@@ -1,0 +1,65 @@
+<h2>📅 Tab 6 — Cohortes</h2>
+<p class="subtitle">Actualmente: solo el heatmap de retención. ¿Qué le falta?</p>
+
+<div class="options">
+
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>Heatmap mejorado + lectura guiada</h3>
+      <p>El heatmap actual se mantiene pero se agrega contexto: una fila de 3 KPIs arriba (retención promedio a 1 mes, 3 meses y 6 meses). Debajo del heatmap, un bloque de texto que destaca automáticamente la mejor y peor cohorte: "La cohorte de Nov 2025 retiene 62% a 3 meses vs 18% promedio histórico". Sin tocar la lógica del gráfico.</p>
+      <div class="mockup" style="margin-top:12px">
+        <div class="mockup-header">Vista previa — Opción A</div>
+        <div class="mockup-body" style="font-family:Inter,sans-serif;font-size:12px;padding:16px">
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px">
+            <div style="background:#fff;border:1px solid #e2e5ef;border-top:2px solid #10b97e;border-radius:8px;padding:10px;text-align:center">
+              <div style="font-size:10px;color:#9099b5">RETENCIÓN 1 MES</div>
+              <div style="font-size:20px;font-weight:700;color:#10b97e">71%</div>
+              <div style="font-size:10px;color:#9099b5">promedio histórico</div>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e5ef;border-top:2px solid #f59e0b;border-radius:8px;padding:10px;text-align:center">
+              <div style="font-size:10px;color:#9099b5">RETENCIÓN 3 MESES</div>
+              <div style="font-size:20px;font-weight:700;color:#f59e0b">43%</div>
+              <div style="font-size:10px;color:#9099b5">promedio histórico</div>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e5ef;border-top:2px solid #ef4444;border-radius:8px;padding:10px;text-align:center">
+              <div style="font-size:10px;color:#9099b5">RETENCIÓN 6 MESES</div>
+              <div style="font-size:20px;font-weight:700;color:#ef4444">28%</div>
+              <div style="font-size:10px;color:#9099b5">promedio histórico</div>
+            </div>
+          </div>
+          <div style="background:#f4f6fa;border-radius:8px;padding:10px;min-height:80px;display:flex;align-items:center;justify-content:center;color:#9099b5;margin-bottom:12px">
+            🟩 Heatmap de retención (ya existe)
+          </div>
+          <div style="background:#f0fdf4;border:1px solid #bbf7d0;border-radius:8px;padding:10px;font-size:11px;color:#1a1d2e;line-height:1.6">
+            <b style="color:#10b97e">✦ Mejor cohorte:</b> Nov 2025 — retiene 62% a 3 meses<br>
+            <b style="color:#ef4444">✦ Peor cohorte:</b> Feb 2024 — retiene solo 8% a 3 meses
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Heatmap + línea de retención por era (pre/post Nov 2025)</h3>
+      <p>Al heatmap existente se le agrega un segundo gráfico: una línea de retención comparando las cohortes pre-Nov 2025 vs post-Nov 2025. La diferencia visual entre las dos curvas debería ser muy clara y contar la historia del impacto del paywall.</p>
+      <div style="background:#f4f6fa;border-radius:8px;padding:10px;margin-top:10px;font-size:12px;color:#5c6280">
+        Más gráficos pero cuenta mejor la historia del antes/después de Nov 2025.
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>Opción A + B combinadas</h3>
+      <p>KPIs de retención promedio arriba → heatmap completo → línea comparativa pre/post Nov 2025 → bloque de insights automáticos. La vista más completa del análisis de retención, con la narrativa del pivot de noviembre integrada.</p>
+      <div style="background:#fff7ed;border:1px solid #fed7aa;border-radius:8px;padding:10px;margin-top:10px;font-size:12px;color:#92400e">
+        💡 Recomendado — el heatmap muestra el detalle, la línea comparativa cuenta la historia.
+      </div>
+    </div>
+  </div>
+
+</div>

@@ -1,0 +1,16 @@
+{"type":"server-started","port":62253,"host":"127.0.0.1","url_host":"localhost","url":"http://localhost:62253","screen_dir":"/Users/julian/sosafe/analytics/.superpowers/brainstorm/38579-1775661368/content","state_dir":"/Users/julian/sosafe/analytics/.superpowers/brainstorm/38579-1775661368/state"}
+{"type":"screen-added","file":"/Users/julian/sosafe/analytics/.superpowers/brainstorm/38579-1775661368/content/tabs-overview.html"}
+{"type":"screen-added","file":"/Users/julian/sosafe/analytics/.superpowers/brainstorm/38579-1775661368/content/tab-diagnostico.html"}
+{"source":"user-event","type":"click","text":"A\n    \n      Data Health Score — Visual primero\n      Un número grande de \"calidad de datos\" (0–100) domina el top de la vista. Debajo, 4 KPI cards con conteos clave. Las inconsistencias se muestran como tarjetas de alerta con colores (rojo/verde), no como texto plano. Los conteos por plan y plataforma se muestran como barras horizontales mini, no listas de bullets.\n      \n        Vista previa — Opción A\n        \n          \n          \n            DATA QUALITY SCORE\n            87\n            /100 — Buena calidad\n          \n          \n          \n            \n              CSV Total\n              18.432\n            \n            \n              Chile (+56)\n              17.891\n            \n            \n              Excluidos\n              541\n            \n            \n              Activos Hoy\n              4.823\n            \n          \n          \n          INCONSISTENCIAS\n          \n            \n              ⚠️\n              23 registrosStore Active / SOSAFE Inactive\n            \n            \n              ✅\n              0 registrosExpirados pero SOSAFE Active","choice":"a","id":null,"timestamp":1775661686341}
+{"type":"screen-added","file":"/Users/julian/sosafe/analytics/.superpowers/brainstorm/38579-1775661368/content/tab-resumen.html"}
+{"type":"screen-added","file":"/Users/julian/sosafe/analytics/.superpowers/brainstorm/38579-1775661368/content/tab-mrr.html"}
+{"type":"screen-added","file":"/Users/julian/sosafe/analytics/.superpowers/brainstorm/38579-1775661368/content/tab-mom.html"}
+{"type":"screen-added","file":"/Users/julian/sosafe/analytics/.superpowers/brainstorm/38579-1775661368/content/tab-churn.html"}
+{"type":"screen-added","file":"/Users/julian/sosafe/analytics/.superpowers/brainstorm/38579-1775661368/content/tab-cohorts.html"}
+{"type":"screen-added","file":"/Users/julian/sosafe/analytics/.superpowers/brainstorm/38579-1775661368/content/tab-cltv.html"}
+{"type":"screen-added","file":"/Users/julian/sosafe/analytics/.superpowers/brainstorm/38579-1775661368/content/tab-plataformas.html"}
+{"type":"screen-added","file":"/Users/julian/sosafe/analytics/.superpowers/brainstorm/38579-1775661368/content/tab-camaras.html"}
+{"type":"screen-added","file":"/Users/julian/sosafe/analytics/.superpowers/brainstorm/38579-1775661368/content/tab-camaras-v2.html"}
+{"type":"screen-added","file":"/Users/julian/sosafe/analytics/.superpowers/brainstorm/38579-1775661368/content/tab-audiencias.html"}
+{"type":"screen-added","file":"/Users/julian/sosafe/analytics/.superpowers/brainstorm/38579-1775661368/content/cmrr-analysis.html"}
+{"type":"server-stopped","reason":"idle timeout"}

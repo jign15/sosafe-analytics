@@ -1,0 +1,73 @@
+<h2>💎 Tab 7 — CLTV</h2>
+<p class="subtitle">Actualmente: 2 métricas + gráfico de barras CLTV por plan. ¿Qué le falta?</p>
+
+<div class="options">
+
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>KPIs expandidos + desglose por plan y plataforma</h3>
+      <p>Fila de 4 KPIs: CLTV promedio, días activo promedio, CLTV con cámara vs sin cámara (2 cards). Dos gráficos: barras CLTV por plan (ya existe) + barras CLTV por plataforma (iOS vs Android). Tabla resumen al final con plan, CLTV promedio, días activos y cantidad de usuarios.</p>
+      <div class="mockup" style="margin-top:12px">
+        <div class="mockup-header">Vista previa — Opción A</div>
+        <div class="mockup-body" style="font-family:Inter,sans-serif;font-size:12px;padding:16px">
+          <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px">
+            <div style="background:#fff;border:1px solid #e2e5ef;border-top:2px solid #e8431a;border-radius:8px;padding:10px">
+              <div style="font-size:10px;color:#9099b5">CLTV PROMEDIO</div>
+              <div style="font-size:17px;font-weight:700;color:#1a1d2e">$98.400</div>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e5ef;border-top:2px solid #4f8ef7;border-radius:8px;padding:10px">
+              <div style="font-size:10px;color:#9099b5">DÍAS ACTIVO PROM.</div>
+              <div style="font-size:17px;font-weight:700;color:#1a1d2e">82 días</div>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e5ef;border-top:2px solid #10b97e;border-radius:8px;padding:10px">
+              <div style="font-size:10px;color:#9099b5">CLTV CON CÁMARA</div>
+              <div style="font-size:17px;font-weight:700;color:#10b97e">$142.800</div>
+              <div style="font-size:10px;color:#10b97e">▲ +45% vs sin cámara</div>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e5ef;border-top:2px solid #9099b5;border-radius:8px;padding:10px">
+              <div style="font-size:10px;color:#9099b5">CLTV SIN CÁMARA</div>
+              <div style="font-size:17px;font-weight:700;color:#1a1d2e">$58.200</div>
+            </div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px">
+            <div style="background:#f4f6fa;border-radius:8px;padding:10px;min-height:60px;display:flex;align-items:center;justify-content:center;color:#9099b5;font-size:11px">📊 CLTV por plan</div>
+            <div style="background:#f4f6fa;border-radius:8px;padding:10px;min-height:60px;display:flex;align-items:center;justify-content:center;color:#9099b5;font-size:11px">📊 CLTV iOS vs Android</div>
+          </div>
+          <div style="background:#fff;border:1px solid #e2e5ef;border-radius:8px;padding:10px">
+            <div style="font-size:10px;font-weight:600;color:#9099b5;margin-bottom:6px">TABLA RESUMEN POR PLAN</div>
+            <div style="display:grid;grid-template-columns:1fr auto auto auto;gap:4px 10px;font-size:11px">
+              <span style="color:#9099b5;font-weight:600">Plan</span><span style="color:#9099b5;font-weight:600">CLTV</span><span style="color:#9099b5;font-weight:600">Días</span><span style="color:#9099b5;font-weight:600">Usuarios</span>
+              <span style="color:#5c6280">Pro Mensual</span><span>$184.000</span><span>154d</span><span>1.240</span>
+              <span style="color:#5c6280">Standard</span><span>$112.000</span><span>94d</span><span>890</span>
+              <span style="color:#5c6280">Basic</span><span>$48.000</span><span>40d</span><span>2.100</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Igual que A + simulador "¿Qué pasa si subo retención?"</h3>
+      <p>Todo lo de la opción A más un slider interactivo: "Si aumento la retención promedio un 10%, el CLTV sube de $98.400 a $X". Te permite ver el impacto financiero de mejorar retención sin necesidad de calcularlo manualmente. Muy útil para decisiones de producto.</p>
+      <div style="background:#fff7ed;border:1px solid #fed7aa;border-radius:8px;padding:10px;margin-top:10px;font-size:12px;color:#92400e">
+        💡 Recomendado si usas este dashboard para justificar inversión en mejoras de producto o cámara.
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>Solo mejorar lo que existe</h3>
+      <p>Mantener la estructura actual (2 métricas + barras por plan) pero aplicar las nuevas KPI cards, agregar las 2 métricas de cámara que ya existen en el código, y mejorar el estilo del gráfico. Sin agregar nueva lógica.</p>
+      <div style="background:#f4f6fa;border-radius:8px;padding:10px;margin-top:10px;font-size:12px;color:#5c6280">
+        Cambio mínimo — rápido de implementar.
+      </div>
+    </div>
+  </div>
+
+</div>
